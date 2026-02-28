@@ -1,0 +1,98 @@
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background: linear-gradient(135deg, #0a0f1c, #111827);
+    font-family: Arial, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    width: 100%;
+    max-width: 700px;
+    background: #111827;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.logo-container{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo{
+    width: 150px;
+}
+
+h1, h2{
+    text-align: center;
+    color: #4caf50;
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 2px solid #4caf50;
+    background: #0a0f1c;
+    color: white;
+    font-size: 15px;
+}
+
+textarea{
+    min-height: 100px;
+    resize: none;
+}
+
+
+button{
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg,#0d47a1,#1565c0);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.03);
+    background: linear-gradient(90deg,#1565c0,#1976d2);
+}
+
+/* SEPARACION */
+.separacion{
+    height: 30px;
+}
+
+/* RESPONSIVE PARA CELULAR */
+@media (max-width: 600px){
+
+    body{
+        padding: 10px;
+    }
+
+    .container{
+        padding: 20px;
+    }
+
+    .logo{
+        width: 120px;
+    }
+
+    input, select, textarea{
+        font-size: 14px;
+        padding: 12px;
+    }
+}

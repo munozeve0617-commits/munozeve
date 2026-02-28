@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIVEXA S.A.S</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+<div class="container">
+    <div class="logo-container">
+        <img src="logo trivexa pag web 2.png" alt="Logo TRIVEXA S.A.S" class="logo">
+    </div>
+    <head>
+<h1>datos del cliente y servicios</h1>
+
+    <input type="text" id="nombre" placeholder="Nombre completo">
+    <input type="text" id="telefono" placeholder="Número celular">
+    <input type="text" id="identidad" placeholder="Cédula o NIT">
+    <input type="text" id="ciudad" placeholder="Ciudad">
+    <input type="email" id="correo" placeholder="Correo electrónico">
+    <input type="text" id="ubicacion" placeholder="Dirección del servicio">
+
+    <select id="tipoServicio">
+        <option disabled selected>tipo servicio</option>
+        <option>Remodelación</option>
+        <option>Mantenimiento</option>
+        <option>Plomería</option>
+        <option>Limpieza</option>
+        <option>Fumigación</option>
+        <option>Construcción</option>
+        <option>Redes eléctricas</option>
+        <option>Transporte de carga</option>
+        <option>Ventas</option>
+        <option>Otros</option>
+    </select>
+
+    <textarea id="descripcion" placeholder="Descripción breve del problema o necesidad"></textarea>
+
+    <button onclick="crearTicket()">ENVIAR SOLICITUD</button>
+
+    <div class="separacion"></div>
+    
+    <h2>Consultar Estado</h2>
+    <input type="text" id="ticketId" placeholder="Ingrese ID del ticket">
+    <button onclick="consultarTicket()">CONSULTAR</button>
+</div>
+
+<script src="javaclientes.js"></script>
+
+</body>
+</html>
